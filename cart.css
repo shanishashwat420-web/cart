@@ -1,0 +1,65 @@
+.parent {
+  display: flex;
+  flex-direction: column; /* stack top and bottom */
+  width: 400px;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f9f9f9;
+}
+
+/* Top section */
+#child1 {
+  position: relative;
+}
+
+#child1 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Sale button top-left */
+.sale-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Heart top-right */
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  color: crimson;
+}
+
+/* Bottom section */
+#child2 {
+  padding: 15px;
+}
+
+#child2 p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.cart-btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: aqua;
+  font-weight: bold;
+  cursor: pointer;
+}
